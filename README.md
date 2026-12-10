@@ -20,6 +20,14 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 
 > A v1.7.3 Final é a versão estável, com interface e instalador em português e inglês.
 
+## v1.7.3.1 — First Update (em validação)
+
+- Regra de ouro da navegação: enquanto a barra lateral está aberta, o foco do comando e do teclado permanece na barra, mesmo quando se muda de página. O foco regressa à página apenas quando a barra é fechada.
+- Navegação Jellyfin unificada para filmes e séries.
+- Cinema: apenas a interface do OmniPlay, com o roxo original da aplicação; interface nativa do MPV desativada para evitar menus sobrepostos.
+
+O instalador desta atualização está em validação. O download oficial continua a apontar para a v1.7.3 até à publicação do novo EXE.
+
 ## Controlos rápidos
 
 **Ao iniciar, o menu lateral está oculto. Carrega em Start / Menu (☰) no comando ou Ctrl + M no teclado para abrir ou fechar o menu. Também podes clicar no logótipo do OmniPlay.**
@@ -48,6 +56,14 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 **Your PC, your console.** OmniPlay brings your game library and media together in a living-room interface for Windows, with Xbox controller navigation, Jellyfin and TMDB integration, and 4K playback through its built-in mpv player.
 
 [**Download the Windows x64 installer**](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.7.3) · [Official website](https://gustavocaldeiradev.github.io/OmniPlay/en.html)
+
+### v1.7.3.1 — First Update (pending validation)
+
+- Golden navigation rule: when the sidebar is open, controller and keyboard focus remain exclusively in the sidebar, even when switching pages. Focus returns to the page only after the sidebar is closed.
+- Unified Jellyfin navigation for movies and TV shows.
+- Exclusive purple OmniPlay Cinema controls; native MPV interface disabled to prevent overlapping menus.
+
+This update is pending Windows validation and installer publication. The official download remains on v1.7.3.
 
 ### Quick controls
 
