@@ -25,6 +25,7 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 - Regra de ouro da navegação: enquanto a barra lateral está aberta, o foco do comando e do teclado permanece na barra, mesmo quando se muda de página. O foco regressa à página apenas quando a barra é fechada.
 - Navegação Jellyfin unificada para filmes e séries.
 - Cinema: apenas a interface do OmniPlay, com o roxo original da aplicação; interface nativa do MPV desativada para evitar menus sobrepostos.
+- Correções de compatibilidade no arranque do MPV e da navegação do comando no Cinema, incluindo os atalhos X (áudio) e Y (legendas) com a barra de reprodução oculta.
 
 O instalador desta atualização está em validação. O download oficial continua a apontar para a v1.7.3 até à publicação do novo EXE.
 
@@ -62,6 +63,7 @@ O instalador desta atualização está em validação. O download oficial contin
 - Golden navigation rule: when the sidebar is open, controller and keyboard focus remain exclusively in the sidebar, even when switching pages. Focus returns to the page only after the sidebar is closed.
 - Unified Jellyfin navigation for movies and TV shows.
 - Exclusive purple OmniPlay Cinema controls; native MPV interface disabled to prevent overlapping menus.
+- MPV startup compatibility and Cinema controller navigation fixes, including X (audio) and Y (subtitles) shortcuts when playback controls are hidden.
 
 This update is pending Windows validation and installer publication. The official download remains on v1.7.3.
 
