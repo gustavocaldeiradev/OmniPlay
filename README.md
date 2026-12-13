@@ -3,7 +3,7 @@
 **O teu PC, a tua consola.**  
 Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegação por comando Xbox.
 
-[**Descarregar para Windows x64**](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.7.3.1) · [Site oficial](https://gustavocaldeiradev.github.io/OmniPlay/) · [Todas as versões](https://github.com/gustavocaldeiradev/OmniPlay/releases)
+[**Descarregar para Windows x64**](https://github.com/gustavocaldeiradev/OmniPlay/releases/download/v1.8.1.7/Instalar_OmniPlay_v1.8.1.7_Final_Polish_Update_Windows_x64.exe) · [Site oficial](https://gustavocaldeiradev.github.io/OmniPlay/) · [Todas as versões](https://github.com/gustavocaldeiradev/OmniPlay/releases)
 
 ### O que podes fazer
 
@@ -14,13 +14,25 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 
 ### Como experimentar
 
-1. Abre a página da [versão 1.7.3.1 — First Update](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.7.3.1) e, em **Assets**, escolhe o instalador `.exe` para Windows x64.
+1. Abre a página da [versão 1.8.1.7 — Final Polish Update](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.8.1.7) e, em **Assets**, escolhe o instalador `.exe` para Windows x64.
 2. Instala e abre o OmniPlay.
 3. Configura as bibliotecas que queres usar.
 
-> A v1.7.3.1 — First Update é a versão estável publicada, com interface e instalador em português e inglês.
+> A v1.8.1.7 — Final Polish Update é a versão estável publicada, com interface e instalador em português e inglês.
 
-## v1.7.3.1 — First Update
+## v1.8.1.7 — Final Polish Update
+
+- Glassmorphism, três tamanhos de capas e títulos adaptativos.
+- Banners com capa interativa, vídeo de fundo e sinopse.
+- Trailers MP4 locais com prioridade; associação múltipla nos jogos e pasta configurável em Settings → Display → Storage · Trailers. Nos filmes e séries, usa o título do Jellyfin no nome do MP4.
+- Capas individuais de temporadas e episódios na mesma página.
+- Fecho automático da barra lateral e navegação contínua entre filas.
+- Verificação de updates no GitHub, download opcional, SHA-256 e confirmação antes de instalar.
+- Notificações temporárias Glass Toast.
+
+[Guia de trailers](https://gustavocaldeiradev.github.io/OmniPlay/#trailers) · [Guia de updates](https://gustavocaldeiradev.github.io/OmniPlay/#updates) · [Notas da versão](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.8.1.7)
+
+## v1.7.3.1 — First Update (histórico)
 
 - Regra de ouro da navegação: enquanto a barra lateral está aberta, o foco do comando e do teclado permanece na barra, mesmo quando se muda de página. O foco regressa à página apenas quando a barra é fechada.
 - Navegação Jellyfin unificada para filmes e séries.
@@ -31,15 +43,15 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 
 ## Controlos rápidos
 
-**Ao iniciar, o menu lateral está oculto. Carrega em Start / Menu (☰) no comando ou Ctrl + M no teclado para abrir ou fechar o menu. Também podes clicar no logótipo do OmniPlay.**
+**Ao iniciar, o menu lateral está oculto. Carrega em Start / Menu (☰) ou Ctrl + M, ou clica no logótipo. Ao selecionar uma página, a barra fecha-se automaticamente.**
 
 | Comando Xbox / XInput | Função |
 |---|---|
 | Start / Menu (☰) | Abrir ou ocultar o menu lateral |
-| A | Confirmar / iniciar jogo |
+| A | Abrir detalhes / confirmar / reproduzir |
 | B | Voltar / fechar menu lateral |
 | ↑ / ↓ | Navegar entre linhas |
-| ← / → | Navegar entre capas |
+| ← / → | Navegar continuamente entre capas e filas |
 | LB / RB | Mudar de plataforma |
 | X | Gerir jogos / abrir áudio durante a reprodução |
 | Y | Pesquisar / abrir legendas durante a reprodução |
@@ -56,9 +68,21 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 
 **Your PC, your console.** OmniPlay brings your game library and media together in a living-room interface for Windows, with Xbox controller navigation, Jellyfin and TMDB integration, and 4K playback through its built-in mpv player.
 
-[**Download the Windows x64 installer**](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.7.3.1) · [Official website](https://gustavocaldeiradev.github.io/OmniPlay/en.html)
+[**Download the Windows x64 installer**](https://github.com/gustavocaldeiradev/OmniPlay/releases/download/v1.8.1.7/Instalar_OmniPlay_v1.8.1.7_Final_Polish_Update_Windows_x64.exe) · [Official website](https://gustavocaldeiradev.github.io/OmniPlay/en.html)
 
-### v1.7.3.1 — First Update
+### v1.8.1.7 — Final Polish Update
+
+- Glassmorphism, three cover sizes and adaptive titles.
+- Cinematic banners with interactive cover artwork and video backgrounds.
+- Local MP4 trailers take priority; multiple game trailers and configurable external storage in Settings → Display → Storage · Trailers. Match movie and TV filenames to the Jellyfin title.
+- Individual season artwork; seasons and episodes on one page.
+- Auto-closing sidebar and continuous navigation across catalog rows.
+- GitHub update checks, optional downloads, SHA-256 verification and installation approval.
+- Temporary Glass Toast notifications.
+
+[Trailer guide](https://gustavocaldeiradev.github.io/OmniPlay/en.html#trailers) · [Update guide](https://gustavocaldeiradev.github.io/OmniPlay/en.html#updates) · [Release notes](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.8.1.7)
+
+### v1.7.3.1 — First Update (history)
 
 - Golden navigation rule: when the sidebar is open, controller and keyboard focus remain exclusively in the sidebar, even when switching pages. Focus returns to the page only after the sidebar is closed.
 - Unified Jellyfin navigation for movies and TV shows.
@@ -69,15 +93,15 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 
 ### Quick controls
 
-**The sidebar is hidden at launch. Press Start / Menu (☰) on your controller or Ctrl + M on your keyboard to show or hide it. You can also click the OmniPlay logo.**
+**The sidebar is hidden at launch. Press Start / Menu (☰), Ctrl + M or click the logo. Selecting a page automatically closes the sidebar.**
 
 | Xbox / XInput | Action |
 |---|---|
 | Start / Menu (☰) | Show / hide sidebar |
-| A | Confirm / launch game |
+| A | Open details / confirm / play |
 | B | Back / close sidebar |
 | ↑ / ↓ | Move between rows |
-| ← / → | Move between covers |
+| ← / → | Move continuously across covers and rows |
 | LB / RB | Switch platforms |
 | X | Manage games / open audio during playback |
 | Y | Search / open subtitles during playback |
