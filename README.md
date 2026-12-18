@@ -3,7 +3,7 @@
 **O teu PC, a tua consola.**  
 Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegação por comando Xbox.
 
-[**Descarregar para Windows x64**](https://github.com/gustavocaldeiradev/OmniPlay/releases/download/v1.8.1.7/Instalar_OmniPlay_v1.8.1.7_Final_Polish_Update_Windows_x64.exe) · [Site oficial](https://gustavocaldeiradev.github.io/OmniPlay/) · [Todas as versões](https://github.com/gustavocaldeiradev/OmniPlay/releases)
+[**Descarregar para Windows x64**](https://github.com/gustavocaldeiradev/OmniPlay/releases/download/v1.8.1.9/Instalar_OmniPlay_v1.8.1.9_Auto_Update_Fix_Windows_x64.exe) · [Site oficial](https://gustavocaldeiradev.github.io/OmniPlay/) · [Todas as versões](https://github.com/gustavocaldeiradev/OmniPlay/releases)
 
 ### O que podes fazer
 
@@ -14,13 +14,13 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 
 ### Como experimentar
 
-1. Abre a página da [versão 1.8.1.7 — Final Polish Update](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.8.1.7) e, em **Assets**, escolhe o instalador `.exe` para Windows x64.
+1. Abre a página da [versão mais recente](https://github.com/gustavocaldeiradev/OmniPlay/releases/latest) e, em **Assets**, escolhe o instalador `.exe` para Windows x64.
 2. Instala e abre o OmniPlay.
 3. Configura as bibliotecas que queres usar.
 
-> A v1.8.1.7 — Final Polish Update é a versão estável publicada, com interface e instalador em português e inglês.
+> A v1.8.1.9 — Auto Update Fix é a versão mais recente publicada, com interface e instalador em português e inglês.
 
-## v1.8.1.7 — Final Polish Update
+## v1.8.1.7 — Final Polish Update (histórico)
 
 - Glassmorphism, três tamanhos de capas e títulos adaptativos.
 - Banners com capa interativa, vídeo de fundo e sinopse.
@@ -68,9 +68,13 @@ Uma interface para jogar e ver filmes no Windows a partir do sofá, com navegaç
 
 **Your PC, your console.** OmniPlay brings your game library and media together in a living-room interface for Windows, with Xbox controller navigation, Jellyfin and TMDB integration, and 4K playback through its built-in mpv player.
 
-[**Download the Windows x64 installer**](https://github.com/gustavocaldeiradev/OmniPlay/releases/download/v1.8.1.7/Instalar_OmniPlay_v1.8.1.7_Final_Polish_Update_Windows_x64.exe) · [Official website](https://gustavocaldeiradev.github.io/OmniPlay/en.html)
+[**Download the Windows x64 installer**](https://github.com/gustavocaldeiradev/OmniPlay/releases/download/v1.8.1.9/Instalar_OmniPlay_v1.8.1.9_Auto_Update_Fix_Windows_x64.exe) · [Official website](https://gustavocaldeiradev.github.io/OmniPlay/en.html)
 
-### v1.8.1.7 — Final Polish Update
+### v1.8.1.9 — Auto Update Fix
+
+The current Windows x64 installer is available on the [latest release page](https://github.com/gustavocaldeiradev/OmniPlay/releases/latest).
+
+### v1.8.1.7 — Final Polish Update (history)
 
 - Glassmorphism, three cover sizes and adaptive titles.
 - Cinematic banners with interactive cover artwork and video backgrounds.
