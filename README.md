@@ -26,7 +26,19 @@ Abre os teus jogos, retoma um filme ou escolhe o próximo episódio com o comand
 | **Filmes e séries** | Navega pelas capas, vê trailers locais e escolhe temporadas e episódios do Jellyfin. |
 | **Leitor** | Reproduz vídeo até 4K no leitor mpv integrado. Muda o áudio com **X** e as legendas com **Y**. |
 
-### Novidades da v1.8.2.6 · Continuar a ver
+### Novidades da v1.8.2.14 · Cinema & Controller Interface
+
+Uma experiência de cinema mais moderna e uma navegação por comando mais completa, mantendo a simplicidade do OmniPlay.
+
+- **Cinema** · Nova barra de reprodução flutuante, com menus de áudio e legendas redesenhados.
+- **Comandos** · Indicadores de até quatro comandos ligados, nível de bateria quando disponível e identificação do comando principal.
+- **Interface** · Relógio na barra superior, sons de navegação opcionais e transições suaves configuráveis.
+- **Bibliotecas** · Logótipos das editoras nas capas dos jogos e navegação Jellyfin por **LB/RB** entre Filmes, Séries e Todas as plataformas.
+- **Atualização** · Compatível com o OmniPlay Auto Update, preservando as configurações e bibliotecas existentes.
+
+[Ver todas as novidades da v1.8.2.14](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.8.2.14)
+
+### Continuar a ver
 
 Quando deixas um filme ou episódio a meio, o Jellyfin guarda a tua posição. Na próxima visita a **Filmes** ou **Séries**, a fila **Continuar a ver** aparece acima das **Novidades**, com os títulos mais recentes primeiro.
 
@@ -112,7 +124,19 @@ Launch a game, resume a movie or pick an episode with your Xbox controller. Omni
 | **Movies and TV shows** | Browse covers, watch local trailers and choose seasons and episodes from Jellyfin. |
 | **Player** | Play videos up to 4K with the built-in mpv player. Press **X** for audio and **Y** for subtitles. |
 
-### New in v1.8.2.6 · Continue watching
+### New in v1.8.2.14 · Cinema & Controller Interface
+
+A more modern cinema experience and improved controller navigation, while keeping OmniPlay simple.
+
+- **Cinema** · New floating playback bar with redesigned audio and subtitle menus.
+- **Controllers** · Indicators for up to four connected controllers, battery levels when available and primary controller identification.
+- **Interface** · Top-bar clock, optional navigation sounds and smooth, configurable transitions.
+- **Libraries** · Publisher logos on game covers and **LB/RB** navigation between Movies, TV Shows and All platforms in Jellyfin.
+- **Update** · Compatible with OmniPlay Auto Update, preserving existing settings and libraries.
+
+[See all changes in v1.8.2.14](https://github.com/gustavocaldeiradev/OmniPlay/releases/tag/v1.8.2.14)
+
+### Continue watching
 
 When you pause a movie or leave an episode unfinished, Jellyfin saves your position. Open **Movies** or **TV Shows** to see **Continue watching** above **Recently added**, with the last title you watched first.
 
